@@ -2,7 +2,7 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-public class Cutin : MonoBehaviour {
+public class CutIn : MonoBehaviour {
 
 	// Use this for initialization
 	void Start () {
